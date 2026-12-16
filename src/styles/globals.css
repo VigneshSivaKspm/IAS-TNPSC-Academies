@@ -1,0 +1,279 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Palette Tokens */
+  --color-petroleum-teal: #103E46;
+  --color-deep-civic-teal: #082B32;
+  --color-administrative-teal: #24656D;
+  --color-burnished-copper: #C28B55;
+  --color-deep-copper: #8D592C;
+  --color-warm-ivory: #F8F5ED;
+  --color-editorial-paper: #F2EDE2;
+  --color-pure-white: #FFFFFF;
+  --color-ink-black: #20282A;
+  --color-charcoal-ink: #303B3D;
+  --color-muted-slate: #5D6B6E;
+  --color-terracotta: #AD5947;
+  --color-deep-terracotta: #8A4032;
+  --color-pale-teal: #E2EFF0;
+  --color-pale-copper: #F1E3D2;
+  --color-soft-clay: #F3E7E1;
+  --color-editorial-border: #D8D9D0;
+  --color-sage-green: #557764;
+
+  /* Typography Families */
+  --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-sans: "Hanken Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-tamil: "Noto Sans Tamil", "Latha", "Vijaya", sans-serif;
+
+  /* Layout Tokens */
+  --max-page-width: 1920px;
+  --container-width: 1360px;
+  --header-offset: 88px;
+
+  /* Mandatory Developer Credit Gradient */
+  --legendary-one-gradient: linear-gradient(90deg, #0066E6 0%, #22C8F4 28%, #65D6B1 55%, #91D66A 78%, #C9EE48 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-warm-ivory);
+  color: var(--color-ink-black);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-warm-ivory);
+  color: var(--color-ink-black);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  overflow-x: clip;
+}
+
+/* Sticky header anchor offset for all target sections */
+section[id],
+div[id] {
+  scroll-margin-top: 84px;
+}
+
+/* Skip to main content */
+.skip-to-content {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 100;
+  background: var(--color-deep-civic-teal);
+  color: var(--color-warm-ivory);
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid var(--color-burnished-copper);
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  outline: 2px solid var(--color-burnished-copper);
+  outline-offset: 2px;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--color-petroleum-teal);
+  outline-offset: 3px;
+}
+
+.dark-surface :focus-visible {
+  outline-color: var(--color-burnished-copper);
+}
+
+/* Container System */
+.leo-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@media (min-width: 768px) {
+  .leo-container {
+    padding-inline: 36px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .leo-container {
+    padding-inline: 64px;
+  }
+}
+
+.leo-wide-container {
+  width: 100%;
+  max-width: var(--max-page-width);
+  margin-inline: auto;
+}
+
+/* Section spacing */
+.leo-section {
+  padding-block: 68px;
+}
+
+@media (min-width: 1024px) {
+  .leo-section {
+    padding-block: 112px;
+  }
+}
+
+/* Editorial Typography Scale */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-reference {
+  font-family: var(--font-mono);
+}
+
+.hero-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(2.375rem, 5.2vw, 5.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.875rem, 3.6vw, 3.85rem);
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+}
+
+.secondary-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.programme-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.375rem, 2vw, 1.95rem);
+  line-height: 1.25;
+}
+
+.stat-number {
+  font-family: var(--font-serif);
+  font-size: clamp(2.625rem, 4.5vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+/* Button Tokens */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  background-color: var(--color-petroleum-teal);
+  color: var(--color-pure-white);
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-deep-civic-teal);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  background-color: transparent;
+  border: 1.5px solid var(--color-petroleum-teal);
+  color: var(--color-petroleum-teal);
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-pale-teal);
+}
+
+.btn-tnpsc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  background-color: var(--color-deep-terracotta);
+  color: var(--color-pure-white);
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.22s ease;
+}
+
+.btn-tnpsc:hover {
+  background-color: #6e3126;
+}
+
+.btn-dark-surface {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  background-color: var(--color-warm-ivory);
+  color: var(--color-deep-civic-teal);
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid transparent;
+  transition: background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.btn-dark-surface:hover {
+  background-color: var(--color-pale-copper);
+  border-color: var(--color-burnished-copper);
+}
+
+/* Editorial Text Link */
+.editorial-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: padding-right 0.2s ease, opacity 0.2s ease;
+}
+
+.editorial-link:hover {
+  padding-right: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

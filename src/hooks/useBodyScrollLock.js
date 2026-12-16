@@ -1,0 +1,17 @@
+import { useEffect } from 'react';
+
+/**
+ * Locks document body scrolling while a modal dialog or mobile drawer is open.
+ */
+export function useBodyScrollLock(isLocked) {
+  useEffect(() => {
+    if (!isLocked) return undefined;
+    const originalOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = originalOverflow;
+    };
+  }, [isLocked]);
+}
+
+export default useBodyScrollLock;

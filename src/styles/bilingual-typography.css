@@ -1,0 +1,16 @@
+/* Tamil Typography & Bilingual Layout Support */
+
+[lang="ta"],
+.tamil-text {
+  font-family: var(--font-tamil);
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.tamil-headline {
+  font-family: var(--font-tamil);
+  font-weight: 600;
+  line-height: 1.5;
+}

@@ -1,0 +1,71 @@
+/* Controlled Editorial Entrance & Micro-Interaction Animations */
+
+@keyframes heroLineReveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroRuleExtend {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes heroPhotoClip {
+  from {
+    opacity: 0.2;
+    clip-path: inset(0 0 10% 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.hero-reveal-1 {
+  animation: heroLineReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+
+.hero-reveal-2 {
+  animation: heroLineReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+.hero-reveal-3 {
+  animation: heroLineReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+}
+
+.hero-reveal-4 {
+  animation: heroLineReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+}
+
+.hero-rule-extend {
+  transform-origin: left center;
+  animation: heroRuleExtend 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+
+.hero-photo-clip {
+  animation: heroPhotoClip 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-reveal-1,
+  .hero-reveal-2,
+  .hero-reveal-3,
+  .hero-reveal-4,
+  .hero-rule-extend,
+  .hero-photo-clip {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

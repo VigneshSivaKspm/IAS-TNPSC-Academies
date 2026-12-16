@@ -1,0 +1,51 @@
+/* Ruled Answer Sheet, Study Resource Covers, and Academic Illustrations */
+
+.ruled-answer-sheet {
+  background-color: #FFFDF8;
+  border: 1px solid var(--color-editorial-border);
+  box-shadow: 0 6px 24px rgba(16, 62, 70, 0.06);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(36, 101, 109, 0.12) 31px,
+    rgba(36, 101, 109, 0.12) 32px
+  );
+  position: relative;
+}
+
+.ruled-answer-margin {
+  border-left: 1.5px solid rgba(173, 89, 71, 0.45);
+}
+
+.resource-book-cover {
+  position: relative;
+  border: 1px solid var(--color-editorial-border);
+  background: linear-gradient(165deg, #103E46 0%, #082B32 100%);
+  color: var(--color-warm-ivory);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resource-book-cover::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(194, 139, 85, 0.4);
+}
+
+.resource-book-cover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(8, 43, 50, 0.18);
+}
+
+.resource-book-cover-copper {
+  background: linear-gradient(165deg, #8A4032 0%, #5B271D 100%);
+}
+
+.resource-book-cover-paper {
+  background: linear-gradient(165deg, #F8F5ED 0%, #ECE4D4 100%);
+  color: var(--color-ink-black);
+}

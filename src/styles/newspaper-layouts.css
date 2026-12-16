@@ -1,0 +1,45 @@
+/* Newspaper-Inspired Layouts for Current Affairs Chronicle & Editorial Spreads */
+
+.chronicle-masthead {
+  border-top: 2px solid var(--color-ink-black);
+  border-bottom: 1px solid var(--color-ink-black);
+  padding-block: 12px;
+}
+
+.chronicle-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+@media (min-width: 1024px) {
+  .chronicle-grid {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 40px;
+  }
+}
+
+.chronicle-column-divider {
+  border-top: 1px solid var(--color-editorial-border);
+  padding-top: 20px;
+}
+
+@media (min-width: 1024px) {
+  .chronicle-column-divider {
+    border-top: 0;
+    border-left: 1px solid var(--color-editorial-border);
+    padding-top: 0;
+    padding-left: 36px;
+  }
+}
+
+.editorial-dropcap::first-letter {
+  font-family: var(--font-serif);
+  float: left;
+  font-size: 3.1rem;
+  line-height: 0.85;
+  padding-right: 10px;
+  padding-top: 4px;
+  color: var(--color-petroleum-teal);
+  font-weight: 700;
+}

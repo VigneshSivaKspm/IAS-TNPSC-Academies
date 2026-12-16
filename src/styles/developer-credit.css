@@ -1,0 +1,52 @@
+/* Mandatory Legendary One Developer Attribution — Independent of Academy Theme */
+
+.developer-credit-bar {
+  background-color: #051B20;
+  border-top: 1px solid rgba(216, 217, 208, 0.16);
+  padding: 16px 20px;
+}
+
+.developer-credit-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(0.8125rem, 1.5vw, 0.9375rem);
+  line-height: 1.4;
+  white-space: nowrap;
+  text-align: center;
+  color: #D7E1E3;
+}
+
+.developer-credit-prefix {
+  color: #D7E1E3;
+  font-weight: 500;
+}
+
+.developer-credit-link {
+  display: inline-block;
+  font-weight: 700;
+  text-decoration: none;
+  color: #65D6B1; /* Accessible solid fallback */
+  background-image: var(--legendary-one-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+  border-radius: 3px;
+  padding-inline: 2px;
+}
+
+.developer-credit-link:hover {
+  filter: brightness(1.12);
+  text-decoration: underline;
+  text-decoration-color: #65D6B1;
+  text-underline-offset: 4px;
+}
+
+.developer-credit-link:focus-visible {
+  outline: 2px solid #65D6B1;
+  outline-offset: 3px;
+}

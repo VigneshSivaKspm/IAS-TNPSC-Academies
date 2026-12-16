@@ -1,0 +1,85 @@
+export const ENROLMENT_DATA = {
+  sectionLabel: '26 / BEGIN WITH CLARITY',
+  heading: 'Your Preparation Starts With an Informed Decision.',
+  stages: [
+    {
+      number: '01',
+      title: 'Identify the Examination',
+      description: 'Understand the examination category and relevant official information.',
+    },
+    {
+      number: '02',
+      title: 'Explore Programme Scope',
+      description: 'Review illustrative coaching content, duration and learning format.',
+    },
+    {
+      number: '03',
+      title: 'Consider Preparation Requirements',
+      description: 'Reflect on existing knowledge, available time and learning preferences.',
+    },
+    {
+      number: '04',
+      title: 'Verify Actual Course Information',
+      description: 'Confirm fees, schedules, study resources, faculty information and terms with a real provider.',
+    },
+    {
+      number: '05',
+      title: 'Complete Actual Enrolment',
+      description: 'Follow the verified enrolment procedures of the selected coaching institution.',
+    },
+  ],
+  checklist: [
+    'Official examination notification',
+    'Educational eligibility',
+    'Age requirements',
+    'Applicable attempt restrictions',
+    'Language requirements',
+    'Examination stages',
+    'Current official syllabus',
+    'Application procedure',
+    'Applicable examination fees',
+    'Required documents',
+    'Official examination dates',
+  ],
+  checklistNote:
+    'Always verify current eligibility rules, syllabus revisions, age criteria and schedules directly through the relevant official examination authorities (UPSC / TNPSC).',
+};
+
+export const ENQUIRY_OPTIONS = {
+  examinations: [
+    'UPSC Civil Services',
+    'TNPSC Group I',
+    'TNPSC Group II & IIA',
+    'TNPSC Group IV',
+    'General Studies',
+    'Current Affairs',
+    'Answer Writing',
+    'Tamil Language Preparation',
+    'Aptitude and Reasoning',
+    'Exploring Civil Services Options',
+  ],
+  qualifications: [
+    'Higher Secondary Education',
+    'Diploma',
+    'Undergraduate Student',
+    'Undergraduate Graduate',
+    'Postgraduate Graduate',
+    'Other Qualification Category',
+    'Exploring My Options',
+  ],
+  preparationStages: [
+    'Starting Preparation',
+    'Building Foundations',
+    'Continuing Preparation',
+    'Preliminary Examination Practice',
+    'Main Examination Writing Practice',
+    'Revision and Review',
+    'Interview Awareness',
+    'Exploring Options',
+  ],
+  languages: ['Tamil', 'English', 'Bilingual', 'Not Yet Decided'],
+  formats: ['Classroom', 'Online', 'Hybrid', 'Weekend', 'Not Yet Decided'],
+  batches: ['Morning', 'Day', 'Afternoon', 'Evening', 'Weekend', 'Online', 'Not Yet Decided'],
+  durations: ['Below 3 Months', '3–6 Months', '6–12 Months', '12–18 Months', 'Not Yet Decided'],
+  starts: ['Exploring Immediate Preparation', 'Within 1 Month', 'Within 3 Months', 'Exploring Future Options'],
+};
